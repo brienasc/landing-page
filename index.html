@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seu Nome - Portfólio Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a href="#sobre" class="nav-link">Sobre</a>
+            <a href="#habilidades" class="nav-link">Habilidades</a>
+            <a href="#projetos" class="nav-link">Projetos</a>
+            <a href="#contato" class="nav-link">Contato</a>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="hero" id="inicio">
+            <div class="hero-content">
+                <h1 class="hero-name">Gabriella Maria Nascimento da Silva</h1>
+                <p class="hero-subtitle">Estudante de Ciência da Computação focada em desenvolvimento web</p>
+                <a href="#projetos" class="btn-primary">Veja meus projetos</a>
+            </div>
+        </section>
+
+        <section class="sobre" id="sobre">
+            <div class="container">
+                <h2 class="section-title">Sobre mim</h2>
+                <div class="sobre-content">
+                    <div class="sobre-texto">
+                        <p class="sobre-paragrafo">
+                            Olá! Sou uma estudante apaixonada por tecnologia e desenvolvimento de software. 
+                            Atualmente cursando Ciência da Computação, tenho especial interesse em 
+                            desenvolvimento web com foco em front-end, e criação de soluções digitais inovadoras.
+                        </p>
+                        <p class="sobre-paragrafo">
+                            Sempre em busca de novos desafios e oportunidades para aplicar meus conhecimentos, 
+                            dedico-me ao aprendizado contínuo de novas tecnologias e metodologias de desenvolvimento. 
+                            Meu objetivo é contribuir para projetos que façam a diferença na sociedade.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="habilidades" id="habilidades">
+            <div class="container">
+                <h2 class="section-title">Habilidades Técnicas</h2>
+                <div class="habilidades-grid">
+                    <div class="habilidade-card">
+                        <h3 class="habilidade-titulo">Linguagens de Programação</h3>
+                        <ul class="habilidade-lista">
+                            <li>Python</li>
+                            <li>JavaScript</li>
+                            <li>PHP</li>
+                            <li>C</li>
+                        </ul>
+                    </div>
+                    <div class="habilidade-card">
+                        <h3 class="habilidade-titulo">Desenvolvimento Web</h3>
+                        <ul class="habilidade-lista">
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>JavaScript ES6+</li>
+                            <li>Angular</li>
+                        </ul>
+                    </div>
+                    <div class="habilidade-card">
+                        <h3 class="habilidade-titulo">Ferramentas & Tecnologias</h3>
+                        <ul class="habilidade-lista">
+                            <li>Git & GitHub</li>
+                            <li>MySQL</li>
+                            <li>VS Code</li>
+                            <li>Docker</li>
+                        </ul>
+                    </div>
+                    <div class="habilidade-card">
+                        <h3 class="habilidade-titulo">Outras Competências</h3>
+                        <ul class="habilidade-lista">
+                            <li>Lógica de Programação</li>
+                            <li>Estruturas de Dados</li>
+                            <li>Análise de Dados</li>
+                            <li>Design Thinking</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="projetos" id="projetos">
+            <div class="container">
+                <h2 class="section-title">Projetos em Destaque</h2>
+                
+                <article class="projeto-card">
+                    <div class="projeto-imagens">
+                        <div class="carrossel" data-projeto="education">
+                            <div class="carrossel-container">
+                                <img src="img/education-1.png" alt="Education Solutions - Interface Principal" class="carrossel-imagem ativa">
+                                <img src="img/education-2.png" alt="Education Solutions - Dashboard" class="carrossel-imagem">
+                                <img src="img/education-3.png" alt="Education Solutions - Módulo de Cursos" class="carrossel-imagem">
+                                <img src="img/education-4.png" alt="Education Solutions - Sistema de Avaliação" class="carrossel-imagem">
+                                <img src="img/education-5.png" alt="Education Solutions - Relatórios" class="carrossel-imagem">
+                                <img src="img/education-6.png" alt="Education Solutions - Configurações" class="carrossel-imagem">
+                            </div>
+                            <button class="carrossel-btn carrossel-prev" data-direction="prev">&#8249;</button>
+                            <button class="carrossel-btn carrossel-next" data-direction="next">&#8250;</button>
+                            <div class="carrossel-indicadores">
+                                <span class="indicador ativo" data-slide="0"></span>
+                                <span class="indicador" data-slide="1"></span>
+                                <span class="indicador" data-slide="2"></span>
+                                <span class="indicador" data-slide="3"></span>
+                                <span class="indicador" data-slide="4"></span>
+                                <span class="indicador" data-slide="5"></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="projeto-info">
+                        <h3 class="projeto-titulo">Education Solutions</h3>
+                        <p class="projeto-descricao">
+                            Plataforma que permite a criação, gerenciamento e aplicação de avaliações educacionais. 
+                            A plataforma oferece uma interface intuitiva para educadores criarem itens de avaliação, 
+                            organizarem cursos e acompanharem o desempenho dos estudantes. Desenvolvida durante a 
+                            Residência em TIC, programa realizado pelo Easy (Centro de Pesquisa em Engenharia e Sistemas), 
+                            em parceria com a UFAL (Universidade Federal de Alagoas), Instituto BRISA, Softex, SENAI e o 
+                            Governo Federal.
+                        </p>
+                        <div class="projeto-tecnologias">
+                            <span class="tecnologia">HTML5</span>
+                            <span class="tecnologia">CSS3</span>
+                            <span class="tecnologia">TypeScript</span>
+                            <span class="tecnologia">Angular</span>
+                            <span class="tecnologia">PHP</span>
+                            <span class="tecnologia">Laravel</span>
+                        </div>
+                        <div class="projeto-links">
+                            <a href="https://github.com/brienasc/technology-solutions" target="_blank" class="btn-secundario">Ver no GitHub</a>
+                            <a href="https://educationsolutions.duckdns.org/" target="_blank" class="btn-secundario">Demo Online</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="projeto-card">
+                    <div class="projeto-imagens">
+                        <div class="carrossel" data-projeto="gamedesign">
+                            <div class="carrossel-container">
+                                <img src="img/game-1.png" alt="Game Design - Personagem Principal" class="carrossel-imagem ativa">
+                                <img src="img/game-2.png" alt="Game Design - Conceitos de Arte" class="carrossel-imagem">
+                                <img src="img/game-3.png" alt="Game Design - Ambiente do Jogo" class="carrossel-imagem">
+                            </div>
+                            <button class="carrossel-btn carrossel-prev" data-direction="prev">&#8249;</button>
+                            <button class="carrossel-btn carrossel-next" data-direction="next">&#8250;</button>
+                            <div class="carrossel-indicadores">
+                                <span class="indicador ativo" data-slide="0"></span>
+                                <span class="indicador" data-slide="1"></span>
+                                <span class="indicador" data-slide="2"></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="projeto-info">
+                        <h3 class="projeto-titulo">Game Design - Omnia: Ecos da Natureza</h3>
+                        <p class="projeto-descricao">
+                            Projeto desenvolvido para projeto acadêmico do 5º período do curso de Ciência da Computação,
+                            focado na criação de personagens para um jogo indie.
+                            Desenvolvimento completo desde o conceito inicial até a arte final, 
+                            incluindo design de personagens, ambientação e elementos visuais. 
+                            Trabalho que combina criatividade artística com conhecimentos técnicos.
+                        </p>
+                        <div class="projeto-tecnologias">
+                            <span class="tecnologia">LibreSprite</span>
+                            <span class="tecnologia">Concept Art</span>
+                            <span class="tecnologia">Character Design</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="contato" id="contato">
+            <div class="container">
+                <h2 class="section-title">Entre em Contato</h2>
+                <div class="contato-content">
+                    <p class="contato-texto">
+                        Estou sempre aberta a novas oportunidades e colaborações. 
+                        Vamos conversar sobre projetos, ideias ou apenas trocar experiências!
+                    </p>
+                    <div class="contato-info">
+                        <a href="mailto:gabinascimentoo@hotmail.com" class="contato-link">
+                            <span class="contato-icon">✉</span>
+                            E-mail
+                        </a>
+                        <a href="https://www.linkedin.com/in/brienascimento" class="contato-link" target="_blank">
+                            <span class="contato-icon">🔗</span>
+                            LinkedIn
+                        </a>
+                        <a href="https://github.com/brienasc" class="contato-link" target="_blank">
+                            <span class="contato-icon">🐙</span>
+                            GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">Desenvolvido por Gabriella Maria Nascimento da Silva – 2025</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
